@@ -17,6 +17,6 @@
   "dependencies": {
     "@actual-app/api": "^1.0.0",
     "date-fns": "2.0.0-alpha.27",
-    "uuid": "3.3.2"
+    "uuid": "14.0.0"
   }
 }
